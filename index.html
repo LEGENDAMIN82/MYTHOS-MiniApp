@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#090909">
+<title>MYTHOS | میراث خدایان</title>
+<style>
+:root{--gold:#d8b45a;--gold2:#f2d98c;--bg:#090909;--panel:#151515;--line:#4b3b1b;--muted:#aaa}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at top,#29200e 0,#0b0b0b 42%,#050505 100%);color:#f5f0e4;font-family:Tahoma,Arial,sans-serif;min-height:100vh}
+header{padding:28px 18px 22px;text-align:center;border-bottom:1px solid var(--line);background:linear-gradient(180deg,#211a0d99,transparent)}
+.logo{font-family:Georgia,serif;letter-spacing:5px;font-size:34px;color:var(--gold2);text-shadow:0 0 22px #b58b2c66}
+.subtitle{margin-top:8px;color:#c9b77f;font-size:13px}
+.wrap{max-width:760px;margin:auto;padding:18px}
+.hero{border:1px solid var(--line);border-radius:18px;padding:20px;background:linear-gradient(135deg,#211a0e,#111);box-shadow:0 12px 35px #0008}
+.eyebrow{color:var(--gold);font-size:12px}
+h1{font-size:22px;margin:9px 0 5px}
+.hero p{margin:0;color:var(--muted);font-size:13px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:14px}
+.stat,.card{background:linear-gradient(145deg,#191919,#101010);border:1px solid #3b321f;border-radius:14px;padding:14px}
+.stat small{display:block;color:var(--muted);font-size:12px}
+.stat strong{display:block;color:var(--gold2);font-size:22px;margin-top:8px;direction:ltr;text-align:right}
+.section-title{color:var(--gold2);font-size:17px;margin:24px 2px 12px}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.card{min-height:95px;text-align:right;color:#f5f0e4;cursor:pointer;font:inherit}
+.card b{display:block;color:var(--gold2);margin-bottom:7px}
+.card span{font-size:12px;color:var(--muted)}
+.card:active{transform:scale(.985);border-color:var(--gold)}
+.notice{margin-top:16px;padding:13px;border:1px solid #57451e;border-radius:12px;color:#c9bd9e;font-size:12px;line-height:1.9;background:#17130b}
+footer{text-align:center;color:#777;font-size:11px;padding:26px 10px}
+button{font:inherit}
+@media(min-width:600px){.grid{grid-template-columns:repeat(4,1fr)}.cards{grid-template-columns:repeat(3,1fr)}}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">MYTHOS</div>
+  <div class="subtitle">میراث خدایان · جهان اساطیر یونان</div>
+</header>
+<main class="wrap">
+  <section class="hero">
+    <div class="eyebrow">تالار فرمانروایی</div>
+    <h1 id="playerName">قهرمان، به جهان MYTHOS خوش آمدی</h1>
+    <p>آمار ثبت‌شدهٔ قهرمان تو</p>
+    <div class="grid">
+      <div class="stat"><small>قهرمان</small><strong id="hero">—</strong></div>
+      <div class="stat"><small>سطح</small><strong id="level">—</strong></div>
+      <div class="stat"><small>تجربه</small><strong id="xp">—</strong></div>
+      <div class="stat"><small>سلامتی</small><strong id="hp">—</strong></div>
+      <div class="stat"><small>دراخما</small><strong id="drachma">—</strong></div>
+      <div class="stat"><small>آرکئون</small><strong id="archeon">—</strong></div>
+      <div class="stat"><small>پیروزی</small><strong id="wins">—</strong></div>
+      <div class="stat"><small>شکست</small><strong id="losses">—</strong></div>
+    </div>
+  </section>
+
+  <h2 class="section-title">دروازه‌های MYTHOS</h2>
+  <section class="cards">
+    <button class="card" data-cmd="⚔️ مبارزه"><b>⚔️ میدان نبرد</b><span>ورود به نبردها و دوئل‌ها</span></button>
+    <button class="card" data-cmd="/heroes"><b>🛡️ قهرمانان</b><span>شناخت و انتخاب قهرمانان</span></button>
+    <button class="card" data-cmd="/titans"><b>🌋 تایتان‌ها</b><span>رویارویی با نیروهای نخستین</span></button>
+    <button class="card" data-cmd="pets"><b>🐉 همراهان</b><span>موجودات همراه و توانایی‌ها</span></button>
+    <button class="card" data-cmd="shop"><b>🏛️ بازار اساطیری</b><span>سلاح، زره، سپر و یادگارها</span></button>
+    <button class="card" data-cmd="/dictionary"><b>📜 میراث خدایان</b><span>خدایان، قهرمانان و جهان‌ها</span></button>
+    <button class="card" data-cmd="missions"><b>🎯 مأموریت‌ها</b><span>چالش‌ها و پاداش‌ها</span></button>
+    <button class="card" data-cmd="/leaderboard"><b>👑 تالار جاودانگان</b><span>رتبه‌بندی جنگجویان</span></button>
+  </section>
+  <div class="notice" id="notice">این صفحه، اطلاعاتی را که ربات هنگام بازکردن مینی‌اپ ارسال کرده نمایش می‌دهد. برای اجرای عملیات بازی، دکمهٔ مربوطه را بزن و ادامه را در گفت‌وگوی ربات انجام بده.</div>
+</main>
+<footer>MYTHOS · THE LEGACY OF THE GODS</footer>
+<script>
+const q=new URLSearchParams(location.search);
+const get=(k,fallback="—")=>q.has(k)&&q.get(k)!==""?q.get(k):fallback;
+const heroNames={jason:"جیسون",atalanta:"آتالانتا",odysseus:"اودیسئوس",theseus:"تِسئوس",perseus:"پرسئوس",bellerophon:"بلروفون",achilles:"آشیل",heracles:"هرکول"};
+document.getElementById("hero").textContent=heroNames[get("h","").toLowerCase()]||get("h");
+document.getElementById("level").textContent=get("l");
+document.getElementById("xp").textContent=get("x");
+document.getElementById("hp").textContent=get("hp")+"/"+get("mh");
+document.getElementById("drachma").textContent=get("d");
+document.getElementById("archeon").textContent=get("a");
+document.getElementById("wins").textContent=get("w");
+document.getElementById("losses").textContent=get("ls");
+document.getElementById("playerName").textContent="قهرمان، به جهان MYTHOS خوش آمدی";
+document.querySelectorAll("[data-cmd]").forEach(btn=>btn.addEventListener("click",()=>{
+  const cmd=btn.dataset.cmd;
+  const text=cmd==="pets"?"همراهان":cmd==="shop"?"بازار اساطیری":cmd==="missions"?"مأموریت‌ها":cmd;
+  document.getElementById("notice").textContent="برای ورود به بخش «"+text+"»، به گفت‌وگوی خصوصی ربات @Mythosnbot برگرد و همین دستور/بخش را از منوی ربات انتخاب کن. این نسخه هنوز اجرای مستقیم فرمان‌ها از داخل صفحه را پشتیبانی نمی‌کند.";
+}));
+</script>
+</body>
+</html>
